@@ -1,0 +1,19 @@
+Welcome to the BUEv2 wiki! Apologies from the brevity and intelligible-ness. This is intended to just be used by the site editors.
+
+# Rough Roadmap
+### Items organized in a vaguely chronological manner. Can be done out-of-order when possible
+
+* Finish importing the rest of the already made weapons
+* Tweak weapons where needed
+* Make the header a link to the main page
+* Make a better version of the header
+* Collect more weapon ideas
+* Create a weapon idea submission area (or just steal them. why be honest and decent when we can do that)
+* Item sets/Theme sets? (The Futuristic Firstbaseman - Killroy Kicker and Ro-Bat)
+* Get partner(s) to help refine site
+* Maps
+* Cosmetics (Cases? Crates?)
+* War Paints
+* See if mod is possible (a la Custom Weapons or AW2)
+* If not, see if stand-alone mod is possible (a la TF2C) (Maybe don't go this far)
+* Add option to switch between "Legacy Mode" (Classic BUE Layout) and "Modern Mode" (Valve Update Pages)
