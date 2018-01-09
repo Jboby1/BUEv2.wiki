@@ -9,11 +9,12 @@ Welcome to the BUEv2 wiki! Apologies from the brevity and intelligible-ness. Thi
 * Make a better version of the header
 * Collect more weapon ideas
 * Create a weapon idea submission area (or just steal them. why be honest and decent when we can do that)
-* Item sets/Theme sets? (The Futuristic Firstbaseman - Killroy Kicker and Ro-Bat)
 * Get partner(s) to help refine site
+* Split weapon pages into slots when we get enough weapons for that to be a good idea
 * Maps
-* Cosmetics (Cases? Crates?)
+* Cosmetics
 * War Paints
+* Cases? Crates? Sets?
 * See if mod is possible (a la Custom Weapons or AW2)
 * If not, see if stand-alone mod is possible (a la TF2C) (Maybe don't go this far)
 * Add option to switch between "Legacy Mode" (Classic BUE Layout) and "Modern Mode" (Valve Update Pages)
