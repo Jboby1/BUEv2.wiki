@@ -1,7 +1,7 @@
 Welcome to the BUEv2 wiki! Apologies from the brevity and intelligible-ness. This is intended to just be used by the site editors.
 
 # Rough Roadmap
-(Items organized in a vaguely chronological manner. Can be done out-of-order when possible)
+(Items organized in a vaguely chronological/most plausible manner. Can be done out-of-order when possible)
 
 * Finish importing the rest of the already made weapons
 * Tweak weapons where needed
