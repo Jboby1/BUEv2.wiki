@@ -6,6 +6,7 @@ Welcome to the BUEv2 wiki! Apologies from the brevity and intelligible-ness. Thi
 * Tweak weapons where needed
 * Collect more weapon ideas
 * Create a weapon idea submission area (or just steal them. why be honest and decent when we can do that)
+* Make a credits page (for people who submitted ideas, made the models i used/stole, or helped and inspired me)
 * Get partner(s) to help refine site
 * Get one of those to-do list things that TF2C used (Trello?) to better organize the roadmap
 * Split weapon pages into slots when we get enough weapons for that to be a good idea
